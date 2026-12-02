@@ -46,7 +46,7 @@ function Index() {
               </div>
               <div>
                 <p>Sábado 13 de noviembre de 2027</p>
-                <span>16:00 a 20:00 h · Ciudad de México</span>
+                <span>16:00 a 20:00 h</span>
               </div>
             </div>
             <div className="hero-actions">
@@ -59,11 +59,6 @@ function Index() {
             </div>
           </div>
           <div className="hero-art">
-            <div className="anniversary-stamp">
-              <small>LECTURAS &</small>
-              <strong>encuentros</strong>
-              <small>DESDE EL CORAZÓN</small>
-            </div>
             <BookIllustration />
             <p className="art-caption">Un nuevo capítulo merece un buen festejo.</p>
           </div>
