@@ -25,4 +25,4 @@ Copia esta carpeta dentro del proyecto React que tenga configurados los alias `@
 
 ## Evento mostrado
 
-El contenido de la página anuncia el aniversario de Inédita Librería para el sábado 13 de noviembre de 2027, de 16:00 a 20:00, en Ciudad de México.
+La página anuncia el aniversario de Inédita Librería para el sábado 13 de noviembre de 2027, de 16:00 a 20:00. Esta versión no especifica la ciudad.
